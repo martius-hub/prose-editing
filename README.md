@@ -28,4 +28,4 @@ Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKI
 
 ## 검증과 다음 개선
 
-`skills-ref validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
+`pip install skills-ref`로 검증기를 설치한 뒤 `agentskills validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
