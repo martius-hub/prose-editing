@@ -4,7 +4,7 @@
 
 ## 빠른 시작
 
-Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKILL.md`와 `references/`를 함께 복사하고 폴더 이름은 유지하세요. Claude Code 프로젝트에 설치한다면 이 파일들이 `.claude/skills/prose-editing/` 아래에 오도록 둡니다. Claude에 커스텀 스킬로 올릴 때는 이름이 일치하는 `prose-editing/` 폴더가 최상위에 오도록 ZIP으로 압축합니다. 설치 기능이 없는 도구에서는 `SKILL.md`와 해당 참고 문서를 열어 적용해 달라고 요청하세요.
+Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKILL.md`와 `references/`를 함께 복사하고 폴더 이름은 유지하세요. GitHub의 "Download ZIP"으로 받으면 폴더 이름이 `prose-editing-main`이 되므로 `prose-editing`으로 바꾼 뒤 설치합니다. Claude Code 프로젝트에 설치한다면 이 파일들이 `.claude/skills/prose-editing/` 아래에 오도록 둡니다. Claude에 커스텀 스킬로 올릴 때는 이름이 일치하는 `prose-editing/` 폴더가 최상위에 오도록 ZIP으로 압축합니다. 설치 기능이 없는 도구에서는 `SKILL.md`와 해당 참고 문서를 열어 적용해 달라고 요청하세요.
 
 - "이 블로그 글의 번역투만 고쳐 줘. 해라체와 인용은 그대로."
 - "이 쇼츠 대본을 읽어 보고 두 인물 말투가 겹치는 부분만 고쳐 줘. 사건 순서는 건드리지 마."
@@ -29,4 +29,4 @@ Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKI
 
 ## 검증과 다음 개선
 
-`pip install skills-ref`로 검증기를 설치한 뒤 `agentskills validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
+`pip install skills-ref`로 검증기를 설치한 뒤 `agentskills validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 문서에 따라 같은 검사를 `skills-ref validate`로 안내하기도 하는데, PyPI 배포판(0.1.1)이 설치하는 명령 이름은 `agentskills`입니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
