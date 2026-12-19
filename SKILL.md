@@ -1,6 +1,7 @@
 ---
 name: prose-editing
 description: 한국어 글을 자연스럽게 쓰고 다듬는 한국어 우선 편집 스킬. AI 티·번역투 제거, 문체·높임말 통일, 뉴스레터·블로그·발표/쇼츠 대본·논문 초록·README·PR·UI/i18n 문구의 작성과 편집에 사용. 영어 글의 문체 검토와 윤문도 지원. Draft, review, or revise Korean and English prose without changing its meaning or the writer's voice.
+license: MIT
 metadata:
   version: "0.1.0"
 ---
@@ -19,7 +20,7 @@ metadata:
 | 구성만 봐 줘 | 핵심이 나오는 순서, 근거가 붙는 위치, 반복되는 결론을 살핀다. 문장 윤문이나 점수 매기기는 하지 않는다. |
 | 파일에서 직접 고쳐 줘 | 지정한 파일과 범위만 편집한다. 저장 전후 차이를 확인하고 변경한 파일과 확인하지 못한 점을 알린다. |
 
-한국어 본문은 [한국어 문장](references/korean.md), 영어 본문은 [영어 문장](references/english.md)을 읽는다. 혼합 문서는 문단별로 판단하되 용어·명칭·인용의 원문 표기를 유지한다. UI·기술 문서, 쇼츠·발표 대본, 학술 원고는 [장르별 편집](references/genres.md)도 읽는다. 번역은 요청받았을 때만 한다.
+한국어 본문은 [한국어 문장](references/korean.md), 영어 본문은 [영어 문장](references/english.md)을 읽는다. 혼합 문서는 문단별로 판단하되 용어·명칭·인용의 원문 표기를 유지한다. UI·기술 문서, README·PR, 쇼츠·발표 대본, 학술 원고는 [장르별 편집](references/genres.md)도 읽는다. 번역은 요청받았을 때만 한다.
 
 ## 한 번 읽고, 고치고, 원문과 대조한다
 

@@ -23,9 +23,10 @@ Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKI
 | [`references/genres.md`](references/genres.md) | 쇼츠·발표 대본, UI/i18n·기술 문서, 학술 초록 |
 | [`evals/routing.md`](evals/routing.md) | 모드 선택과 사실·인용·보간값 보존을 점검할 사례 |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 원본별 반영 범위, 검토 버전, 라이선스 원문 |
+| [`LICENSE`](LICENSE) | 이 패키지의 MIT 라이선스 |
 
 [Agent Skills 스펙](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)에 맞춰 `name`, `description`을 두고, 언어·장르 문서는 필요할 때만 읽도록 나눴습니다. 파일 구성과 이 README의 빠른 시작 방식은 [hwpx-skill](https://github.com/martius-hub/hwpx-skill)을 참고했습니다.
 
 ## 검증과 다음 개선
 
-`skills-ref validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
+`pip install skills-ref`로 검증기를 설치한 뒤 `agentskills validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
