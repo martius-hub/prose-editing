@@ -1,0 +1,31 @@
+# prose-editing
+
+한국어 글을 새로 쓰거나 다듬는 Agent Skill입니다. 번역투와 상투적인 문장을 줄이되, 글쓴이의 말투와 사실관계는 그대로 둡니다. 영어 문장도 별도 규칙으로 편집합니다.
+
+## 빠른 시작
+
+Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKILL.md`와 `references/`를 함께 복사하고 폴더 이름은 유지하세요. Claude Code 프로젝트에 설치한다면 이 파일들이 `.claude/skills/prose-editing/` 아래에 오도록 둡니다. Claude에 커스텀 스킬로 올릴 때는 이름이 일치하는 `prose-editing/` 폴더가 최상위에 오도록 ZIP으로 압축합니다. 설치 기능이 없는 도구에서는 `SKILL.md`와 해당 참고 문서를 열어 적용해 달라고 요청하세요.
+
+- "이 블로그 글의 번역투만 고쳐 줘. 해라체와 인용은 그대로."
+- "이 쇼츠 대본을 읽어 보고 두 인물 말투가 겹치는 부분만 고쳐 줘. 사건 순서는 건드리지 마."
+- "이 오류 문구가 뜨는 코드 분기를 확인하고 문구를 고쳐 줘. `{count}`는 유지해."
+- "Review this English announcement for repetition without rewriting it."
+
+초안, 윤문, 진단, 구조 점검, 파일 직접 편집을 구분합니다. 맞춤 규칙이 있으면 기존 문체 규약을 우선합니다. API 키, Gemini, 탐지기 설치가 필요하지 않습니다. AI 사용 여부를 판정하거나 탐지 점수를 낮추는 도구가 아닙니다.
+
+## 저장소 구조
+
+| 파일 | 역할 |
+|---|---|
+| [`SKILL.md`](SKILL.md) | 요청별 결과물, 언어·장르 선택, 보호 항목과 대조 절차 |
+| [`references/korean.md`](references/korean.md) | 높임말, 번역투, 피동, 명사형, 쉼표와 과교정 예외 |
+| [`references/english.md`](references/english.md) | 영어의 과장·공식적인 도입·과한 강조·반복, 그대로 둘 경우 |
+| [`references/genres.md`](references/genres.md) | 쇼츠·발표 대본, UI/i18n·기술 문서, 학술 초록 |
+| [`evals/routing.md`](evals/routing.md) | 모드 선택과 사실·인용·보간값 보존을 점검할 사례 |
+| [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 원본별 반영 범위, 검토 버전, 라이선스 원문 |
+
+[Agent Skills 스펙](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)에 맞춰 `name`, `description`을 두고, 언어·장르 문서는 필요할 때만 읽도록 나눴습니다. 파일 구성과 이 README의 빠른 시작 방식은 [hwpx-skill](https://github.com/martius-hub/hwpx-skill)을 참고했습니다.
+
+## 검증과 다음 개선
+
+`skills-ref validate ./prose-editing`으로 메타데이터를 검사할 수 있습니다. 동작 검증은 [회귀 사례](evals/routing.md)를 설치한 에이전트에 입력한 뒤, 정해진 문장과의 일치가 아니라 보존 조건을 기준으로 채점합니다. 실제 한국어 대본과 문서에 적용해 장르별 과교정과 말투 보존을 비교하는 것은 다음 단계입니다.
