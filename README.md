@@ -23,6 +23,7 @@ Agent Skills 호환 도구에는 `prose-editing` 폴더째 설치합니다. `SKI
 | [`references/genres.md`](references/genres.md) | 쇼츠·발표 대본, UI/i18n·기술 문서, 학술 초록 |
 | [`evals/routing.md`](evals/routing.md) | 모드 선택과 사실·인용·보간값 보존을 점검할 사례 |
 | [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) | 원본별 반영 범위, 검토 버전, 라이선스 원문 |
+| [`LICENSE`](LICENSE) | 이 패키지의 MIT 라이선스 |
 
 [Agent Skills 스펙](https://github.com/agentskills/agentskills/blob/main/docs/specification.mdx)에 맞춰 `name`, `description`을 두고, 언어·장르 문서는 필요할 때만 읽도록 나눴습니다. 파일 구성과 이 README의 빠른 시작 방식은 [hwpx-skill](https://github.com/martius-hub/hwpx-skill)을 참고했습니다.
 
