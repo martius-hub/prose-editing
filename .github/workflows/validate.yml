@@ -1,0 +1,63 @@
+name: Validate Skill
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository into prose-editing directory
+        uses: actions/checkout@v4
+        with:
+          path: prose-editing
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install skills-ref
+        run: pip install skills-ref
+
+      - name: Validate Agent Skill metadata
+        run: agentskills validate ./prose-editing
+
+      - name: Validate JSON fixtures and relative markdown links
+        run: |
+          python - <<'EOF'
+          import json
+          import pathlib
+          import re
+          import sys
+
+          root = pathlib.Path("prose-editing")
+          errors = []
+
+          for json_file in root.rglob("*.json"):
+              try:
+                  json.loads(json_file.read_text(encoding="utf-8"))
+              except Exception as exc:
+                  errors.append(f"Invalid JSON in {json_file}: {exc}")
+
+          link_re = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
+          for md_file in root.rglob("*.md"):
+              text = md_file.read_text(encoding="utf-8")
+              for target in link_re.findall(text):
+                  if target.startswith(("http://", "https://", "#", "mailto:")):
+                      continue
+                  clean = target.split("#", 1)[0]
+                  if not clean:
+                      continue
+                  resolved = (md_file.parent / clean).resolve()
+                  if not resolved.exists():
+                      errors.append(f"Broken link in {md_file}: {target}")
+
+          if errors:
+              for err in errors:
+                  print(err, file=sys.stderr)
+              sys.exit(1)
+          print("All JSON fixtures and relative markdown links are valid.")
+          EOF
