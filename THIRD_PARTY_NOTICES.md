@@ -1,6 +1,6 @@
 # 원본과 라이선스
 
-2026-12-19에 각 기본 브랜치의 파일과 마지막 커밋을 확인했습니다. 이 스킬의 문장, 표와 예시는 새로 작성했습니다. 원본 코드, 데이터셋, 예시, 위키백과 본문·분류를 옮기지 않았습니다. 아래는 설계에 참고한 범위입니다.
+2026-12-19에 각 기본 브랜치의 파일과 마지막 커밋을 확인했습니다. im-not-ai는 2026-12-20에 확인했습니다. 이 스킬의 문장, 표와 예시는 새로 작성했습니다. 원본 코드, 데이터셋, 예시, 위키백과 본문·분류를 옮기지 않았습니다. 아래는 설계에 참고한 범위입니다.
 
 | 원본 | 검토한 커밋 / 날짜 | 라이선스 | 반영 |
 |---|---|---|---|
@@ -8,6 +8,7 @@
 | [blader/humanizer](https://github.com/blader/humanizer) | `a7d8ee0` / 2026-12-13 | MIT | 영어 독자와 글쓴이 목소리부터 판단하고, 의미 있는 대조와 문체를 살리는 기준. |
 | [IsaacEryn/humanizer-ko](https://github.com/IsaacEryn/humanizer-ko) | `e038289` / 2026-11-23 | MIT | 한국어 어미·피동·번역투·연결어미 쉼표와 과교정 예외. 학술과 대본 편집의 별도 경로. |
 | [JellyBrick/korean-prose-skill](https://github.com/JellyBrick/korean-prose-skill) | `e0936e6` / 2026-12-14 | Apache-2.0 | 한국어 문체 규약 우선, UI/i18n의 노출 위치와 분기·보간 확인. Gemini, 외부 API 연동과 스크립트는 넣지 않았습니다. |
+| [epoko77-ai/im-not-ai](https://github.com/epoko77-ai/im-not-ai) | `2b38e63` / 2026-12-15 | MIT | 고친 자리에 새 단정·관용구·격식이 들어오지 않았는지 대조, 서법·각주·제목 줄 보존, 글쓴이 표지 보존, 커밋 메시지 정리 기준, 이미 다듬어진 글을 과교정 기준선으로 삼는 평가. 패턴 분류 체계, 심각도·점수, 표현 사전, 다중 호출 경로, 스크립트, 코퍼스 수치와 예시는 넣지 않았습니다. |
 
 ## 재배포 시 유의할 점
 
@@ -298,6 +299,32 @@ SOFTWARE.
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+```
+
+## im-not-ai: LICENSE
+
+```text
+MIT License
+
+Copyright (c) 2026 epoko77-ai
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ```
 
 ## avoid-ai-writing: NOTICE.md
