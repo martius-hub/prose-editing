@@ -3,7 +3,7 @@ name: prose-editing
 description: 한국어 글을 자연스럽게 쓰고 다듬는 한국어 우선 편집 스킬. AI 티·번역투·사물 존대 제거, 문체·높임말 통일, 블로그·뉴스레터·공지·이메일·보고서·발표/쇼츠 대본·논문 초록·README·PR·UI/i18n 문구의 작성과 편집에 사용. 영어 글의 문체 검토와 윤문도 지원. AI 작성 여부 판정이나 탐지 회피용으로는 쓰지 않는다. Draft, review, or revise Korean and English prose without changing its meaning or the writer's voice.
 license: MIT
 metadata:
-  version: "0.3.2"
+  version: "0.3.3"
 ---
 
 # 글쓰기와 윤문
