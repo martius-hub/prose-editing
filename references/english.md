@@ -15,6 +15,6 @@ Use one term for the same concept. Write out the evidence from the source rather
 
 **Before:** `Our update marks an exciting step forward, offering a simpler way to export invoices. It adds CSV export on the billing page.`
 
-**After:** `You can now export invoices as CSV files from the billing page.`
+**After:** `You can now export invoices as CSV files from the billing page, which makes exporting simpler.`
 
-The revision keeps the feature, file format, and location. It avoids implying that anything about the previous process was measured.
+The revision drops `an exciting step forward`, which only praises the update. It keeps the feature, file format, location, and the claim that exporting is simpler, at the same strength. If the source gives no basis for a claim like that, keep it and flag it below the text instead of cutting it silently.
