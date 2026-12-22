@@ -17,4 +17,4 @@ Use one term for the same concept. Write out the evidence from the source rather
 
 **After:** `You can now export invoices as CSV files from the billing page, which makes exporting simpler.`
 
-The revision drops `an exciting step forward`, which only praises the update. It keeps the feature, file format, location, and the claim that exporting is simpler, at the same strength. If the source gives no basis for a claim like that, keep it and flag it below the text instead of cutting it silently.
+The revision drops `an exciting step forward`, which only praises the update. It keeps the feature, file format, location, and the claim that exporting is simpler, at the same strength. An ordinary product description like this needs no flag. Add a `To confirm` note below the text only when the source says results improved (fewer errors, higher sales, a percentage) without giving a basis, when a phrase can be read two ways, or when you removed a fact, condition, or instruction.
